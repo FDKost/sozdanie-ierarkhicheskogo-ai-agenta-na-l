@@ -4,9 +4,10 @@ from langchain.agents import create_agent, AgentType
 
 # Configure the LLM to connect to LM Studio
 llm = ChatOpenAI(
-    base_url="http://localhost:1234/v1",
-    api_key="fake",
+    model_name="gpt-3.5-turbo",
     temperature=0.7,
+    openai_api_base="http://localhost:1234/v1",
+    openai_api_key="fake",
 )
 
 # Define the get_price tool
